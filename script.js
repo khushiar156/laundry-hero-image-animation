@@ -1,0 +1,1 @@
+console.log("Laundry Hero Image Animation Loaded");
